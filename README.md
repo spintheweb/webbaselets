@@ -17,6 +17,14 @@ Planned domains include:
 Webbaselets should keep their related WBOL content and assets together so they
 can be developed, versioned, and reused as a unit.
 
+## Metadata
+
+Every webbaselet should include localized WBOL metadata that explains its
+purpose, classifies its business domain and functional area, and records its
+`communityValue.stars`, the community-assigned star count for that specific
+webbaselet. Start at `0`; do not use the GitHub repository's star count. Keep
+the value in the WBOL `<metadata>` JSON text.
+
 ## Out of scope
 
 Spin the Web Common (`stwCommon.wbol`) and Spin the Web Studio

@@ -13,4 +13,16 @@
 		<role id="developer" visibility="true"/>
 		<role id="user" visibility="true"/>
     </visibility>
+	<metadata>
+		<text xml:lang="en"><![CDATA[{
+  "purpose": "Provides a webbaselet for defining and using business processes.",
+  "classification": {
+    "domain": "Business Process Management",
+    "functionalArea": "Process definition and management"
+  },
+  "communityValue": {
+    "stars": 0
+  }
+}]]></text>
+	</metadata>
 </webbaselet>
