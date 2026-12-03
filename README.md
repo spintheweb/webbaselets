@@ -1,2 +1,24 @@
-# webbaselets
-Public reusable business-domain webbaselets for Spin the Web
+# Spin the Web Webbaselets
+
+This public repository contains reusable, business-domain webbaselets for Spin
+the Web. Each webbaselet is an independently versioned WBOL module intended to
+be linked into one or more portal webbases.
+
+Planned domains include:
+
+- CRM
+- ERP
+- MRP
+- BPMS
+- MES
+- HR
+- QC
+
+Webbaselets should keep their related WBOL content and assets together so they
+can be developed, versioned, and reused as a unit.
+
+## Out of scope
+
+Spin the Web Common (`stwCommon.wbol`) and Spin the Web Studio
+(`stwStudio.wbol`) are private, project-managed parts of the Webspinner
+repository. They do not belong in this public collection.
