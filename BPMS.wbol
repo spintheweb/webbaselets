@@ -6,9 +6,6 @@
 	<name>
 		<text xml:lang="en" slug="bpms"><![CDATA[BPMS]]></text>
 	</name>
-	<description>
-		<text xml:lang="en"><![CDATA[BPMS allows the definition and use of business processes.]]></text>
-	</description>
 	<visibility>
 		<role id="developer" visibility="true"/>
 		<role id="user" visibility="true"/>
