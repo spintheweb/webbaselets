@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<webbaselet xmlns="https://spintheweb.org/schemas/wbol.xsd"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="https://spintheweb.org/schemas/wbol.xsd ../public/schemas/wbol.xsd"
+	uuid="a5SgchgDWf1i2qYfrfoON4h" langs="en" version="1.0">
+	<name>
+		<text xml:lang="en" slug="bpms"><![CDATA[BPMS]]></text>
+	</name>
+	<description>
+		<text xml:lang="en"><![CDATA[BPMS allows the definition and use of business processes.]]></text>
+	</description>
+	<visibility>
+		<role id="developer" visibility="true"/>
+		<role id="user" visibility="true"/>
+    </visibility>
+</webbaselet>
