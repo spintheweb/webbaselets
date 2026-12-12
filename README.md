@@ -14,6 +14,11 @@ Planned domains include:
 - HR
 - QC
 
+## Available webbaselets
+
+- [BPMS.wbol](./BPMS.wbol) — Business Process Management webbaselet stub.
+- [Calibration.wbol](./Calibration.wbol) — Bilingual (`en`/`it`), SQL-backed Calibration & Metrology Tool Management suite (`connector="calibration"`), with its SQL `database.schema` and `database.seed` embedded directly in the root `<metadata>` JSON.
+
 Webbaselets should keep their related WBOL content and assets together so they
 can be developed, versioned, and reused as a unit.
 
@@ -24,6 +29,10 @@ purpose, classifies its business domain and functional area, and records its
 `communityValue.stars`, the community-assigned star count for that specific
 webbaselet. Start at `0`; do not use the GitHub repository's star count. Keep
 the value in the WBOL `<metadata>` JSON text.
+
+Data-backed webbaselets embed their `database.schema` and `database.seed` inside
+the root `<metadata>` JSON so each webbaselet remains a single self-contained
+artifact.
 
 ## Out of scope
 
