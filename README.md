@@ -17,7 +17,7 @@ Planned domains include:
 ## Available webbaselets
 
 - [BPMS.wbol](./BPMS.wbol) — Business Process Management webbaselet stub.
-- [Calibration.wbol](./Calibration.wbol) — Bilingual (`en`/`it`), SQL-backed Calibration & Metrology Tool Management suite (`connector="calibration"`), with its SQL `database.schema` and `database.seed` embedded directly in the root `<metadata>` JSON.
+- [Calibration.wbol](./Calibration.wbol) — Bilingual (`en`/`it`), PostgreSQL-backed Calibration & Metrology Tool Management suite. Its connector requirement and DDL are embedded in area metadata; optional sample data is in the root `database.seed`.
 
 Webbaselets should keep their related WBOL content and assets together so they
 can be developed, versioned, and reused as a unit.
@@ -30,9 +30,11 @@ purpose, classifies its business domain and functional area, and records its
 webbaselet. Start at `0`; do not use the GitHub repository's star count. Keep
 the value in the WBOL `<metadata>` JSON text.
 
-Data-backed webbaselets embed their `database.schema` and `database.seed` inside
-the root `<metadata>` JSON so each webbaselet remains a single self-contained
-artifact.
+Data-backed areas declare one logical PostgreSQL connector in
+`requires.connector`, with its required tables, optional views, and DDL. Each
+area is bound independently in the portal, including nested areas. Credentials
+remain in the server's connector configuration. Optional sample data is kept
+separately in `database.seed` and is not run by connector setup.
 
 ## Out of scope
 
