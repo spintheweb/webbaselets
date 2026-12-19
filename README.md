@@ -1,8 +1,6 @@
 # Spin the Web Webbaselets
 
-This public repository contains reusable, business-domain webbaselets for Spin
-the Web. Each webbaselet is an independently versioned WBOL module intended to
-be linked into one or more portal webbases.
+This repository contains reusable, business-domain webbaselets for **systems orchestration through portals**, licensed under [Apache-2.0](./LICENSE). Each webbaselet is an independently versioned WBOL module intended to be linked into one or more host portals.
 
 Planned domains include:
 
@@ -39,5 +37,5 @@ separately in `database.seed` and is not run by connector setup.
 ## Out of scope
 
 Spin the Web Common (`stwCommon.wbol`) and Spin the Web Studio
-(`stwStudio.wbol`) are private, project-managed parts of the Webspinner
-repository. They do not belong in this public collection.
+(`stwStudio.wbol`) are project-managed built-in webbaselets maintained in the
+Webspinner repository. They do not belong in this collection.
