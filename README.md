@@ -14,7 +14,6 @@ Planned domains include:
 
 ## Available webbaselets
 
-- [BPMS.wbol](./BPMS.wbol) — Business Process Management webbaselet stub.
 - [Calibration.wbol](./Calibration.wbol) — Bilingual (`en`/`it`), PostgreSQL-backed Calibration & Metrology Tool Management suite. Its connector requirement and DDL are embedded in area metadata; optional sample data is in the root `database.seed`.
 
 Webbaselets should keep their related WBOL content and assets together so they
