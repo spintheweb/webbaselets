@@ -12,8 +12,16 @@ Webspinner, not this repository.
   declare the documented logical PostgreSQL connector contract per area;
   credentials stay in host connector configuration. Keep optional sample data
   separate from connector setup.
+- Follow declarative WBOL/WBLL authoring conventions: keep `<query>` commands
+  data-only (no `@@stwlanguage` branching or HTML markup), place all localized
+  labels and controls in `<layout><text xml:lang="...">`, keep JS minimal (no
+  DOM/HTML injection or JS localization), preserve native STW CSS styling and
+  portal UI/UX, omit redundant `header`/`caption` inside `tabs` panels, and
+  assign distinct integer `sequence` parts to sibling contents that should
+  render together (same integer part forms an RBV-only exclusive group).
 - Validate WBOL structure against
   [`schemas/wbol.xsd`](https://github.com/spintheweb/schemas/blob/main/wbol.xsd)
+  with an XSD 1.0 validator (e.g., `xmllint --noout --schema wbol.xsd <file.wbol>`)
   and compile WBLL with the Webspinner parser where applicable. XSD validation
   alone does not validate opaque WBLL layouts.
 - The README documents no repository-wide build or test command. State which
