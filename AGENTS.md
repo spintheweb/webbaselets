@@ -12,8 +12,12 @@ Webspinner, not this repository.
   declare the documented logical PostgreSQL connector contract per area;
   credentials stay in host connector configuration. Keep optional sample data
   separate from connector setup.
-- Never modify `stwClient.js` when developing WBOL fragments; rely on
-  documented Webspinner runtime capabilities.
+- When creating, editing, or building `.wbol` files, do not modify Webspinner
+  runtime logic, client scripts, or stylesheets (`stwSpinner.js`,
+  `stwComponents/`, `stwContents/`, `stwElements/`, `stwScripts/`,
+  `stwStyles/`); rely on documented Webspinner runtime capabilities. If a
+  required runtime or API capability is missing, stop and report the gap
+  instead of patching Webspinner unprompted.
 - Follow declarative WBOL/WBLL authoring conventions: keep `<query>` commands
   data-only (no `@@stwlanguage` branching or HTML markup), place all localized
   labels and controls in `<layout><text xml:lang="...">`, keep JS minimal (no
