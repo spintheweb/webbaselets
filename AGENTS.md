@@ -22,9 +22,12 @@ Webspinner, not this repository.
   data-only (no `@@stwlanguage` branching or HTML markup), place all localized
   labels and controls in `<layout><text xml:lang="...">`, keep JS minimal (no
   DOM/HTML injection or JS localization), preserve native STW CSS styling and
-  portal UI/UX, omit redundant `header`/`caption` inside `tabs` panels, and
-  assign distinct integer `sequence` parts to sibling contents that should
-  render together (same integer part forms an RBV-only exclusive group).
+  portal UI/UX, omit redundant `header`/`caption` inside `tabs` panels, assign
+  distinct integer `sequence` parts to sibling contents that should render
+  together (same integer part forms an RBV-only exclusive group), always use
+  canonical 23-character UUIDs (`[wapc]` + 22 base62 chars matching
+  `schemas/wbol.xsd`), and prefer `stwMessage()` / `await stwConfirm()` over
+  raw `window.alert()` / `window.confirm()`.
 - Validate WBOL structure against
   [`schemas/wbol.xsd`](https://github.com/spintheweb/schemas/blob/main/wbol.xsd)
   with an XSD 1.0 validator (e.g., `xmllint --noout --schema wbol.xsd <file.wbol>`)
